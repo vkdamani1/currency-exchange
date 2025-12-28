@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VINOD FX | Premium Currency Suite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2454/2454269.png">
+</head>
+<body>
+    <div class="glass-container">
+        <div class="brand-identity">
+            <div class="logo-icon">V</div>
+            <div class="logo-text">INOD <span>FX</span></div>
+        </div>
+
+        <div class="converter-card">
+            <div class="input-group">
+                <label>Amount</label>
+                <input type="number" id="amount-input" value="1" placeholder="0.00">
+            </div>
+
+            <div class="selection-row">
+                <div class="custom-dropdown" id="from-drop">
+                    <div class="selected-box">
+                        <img src="https://flagcdn.com/w40/us.png" id="from-img">
+                        <span id="from-text">USD</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="options-list" id="from-list"></ul>
+                </div>
+
+                <button class="swap-circle" id="swap-btn">
+                    <i class="fas fa-repeat"></i>
+                </button>
+
+                <div class="custom-dropdown" id="to-drop">
+                    <div class="selected-box">
+                        <img src="https://flagcdn.com/w40/pk.png" id="to-img">
+                        <span id="to-text">PKR</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="options-list" id="to-list"></ul>
+                </div>
+            </div>
+
+            <div class="display-area">
+                <p class="rate-label">Current Exchange Rate</p>
+                <h1 id="result-text">1 USD = 278.50 PKR</h1>
+            </div>
+
+            <button class="main-btn" id="convert-btn">Convert Now</button>
+        </div>
+
+        <footer class="minimal-footer">
+            <p>Crafted with Precision by <strong>Vinod Kumar</strong></p>
+            <div class="social-web">
+                <a href="https://github.com/vk0255824-hub" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vinod-kumar-09934834b" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p class="rights">© 2024 VINOD FX • All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
